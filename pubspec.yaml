@@ -1,0 +1,47 @@
+name: itunes
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.1.1+1  # For easy animations
+  shimmer: ^3.0.0           # For loading effects
+  http: ^1.1.0
+  just_audio: ^0.9.32
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.0
+  cloud_firestore: ^5.4.0
+ 
+  image_picker: ^1.0.0
+ 
+  image: ^4.0.17
+  camera: ^0.11.0+1
+  http_parser: ^4.0.2
+  google_fonts: ^6.2.1
+  google_sign_in: ^6.1.6  # Add this line
+  
+  shared_preferences: ^2.2.2
+  uuid: ^4.2.1
+  share_plus: ^7.2.1
+  url_launcher: ^6.2.2      # For opening external URLs
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/google.png
+    - assets/images/night.png
+    - assets/images/music.jpg
+    
+    #- assets/labels.txt
+
+ 
